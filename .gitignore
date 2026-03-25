@@ -1,0 +1,14 @@
+.*
+!.gitignore
+!.github/
+
+bin/
+dist/
+data/
+tmp/
+build/
+frontend/node_modules/
+wcfLink-GUI
+*.db
+*.db-shm
+*.db-wal
