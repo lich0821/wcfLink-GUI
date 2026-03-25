@@ -25,3 +25,8 @@ cd /path/to/wcfLink-GUI
 go mod download
 wails dev
 ```
+## FAQ
+1. mac 怎么过签名？
+```
+sudo xattr -d com.apple.quarantine "/path/to/wcfLink.app"
+```
